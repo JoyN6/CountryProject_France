@@ -1,55 +1,49 @@
 <!DOCTYPE html>
-<!-- WD Lesson 2.6: 
-     How can we create a website?
-     How can we add CSS to a web page? -->
 
-<!-- Resources 
-     https://slickplan.com/blog/types-of-website-structure 
-     https://www.w3schools.com/css/css_website_layout.asp
-     https://www.w3schools.com/css/default.asp 
-     https://www.w3schools.com/css/css_howto.asp
--->
-<html>
   <head>
-    <title>WD Lesson 2.6 Practical</title>
+    <title>Explore France</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
     <script src="script.js"></script>
     <style>
       *{
-        background-color: green;
+        background-color: rgb(0, 85, 164);
       }
-      /* Challenge 6: Using internal styling,  change the color of the web page.
-     
-      /* Further challenges are located in style.css  */
-
-      /* Challenge 12: Create the other pages in the sitemap using index.html as the template. 
-                       Modify the heading in the banner container appropriately to match the topic of the web page.
-                       Modify the image included to match the topic of the web page.
-                       Provide an appropriate paragraph to the main container to match the topic of the web page.
-
-      */
-      
+   
     </style>
   </head>
   <body>
-    <!-- Challenge 1: Create the navigation bar in support of the sitemap associated with the website. -->
+
 <nav>
-  <a href="index.html">Homepage</a>
-  <a href="html.html">HTML</a>
-  <a href="css.html">CSS</a>
-  <a href="js.html">JavaScript</a>
+    <a href="index.html">Home</a>
+    <a href="culture.html">Culture</a>
+    <a href="landmarks.html">Landmarks</a>
+    <a href="food.html">Food</a>
 </nav>
-    <!-- Challenge 2: Create a banner container with heading of "Web Development".  Give it a class of "banner".-->
-<div class="banner">
-  <h1>Web Development</h1>
-</div>
-    <div class="main">
-      <!-- Challenge 3: Add the image of webicons.png-->
-       <img style="height: 100;" src="webicons.png">
-      <!-- Challenge 4: Using inline styling, resize the above image appropriately -->
-      <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
-<p>Web development is the process of building and maintaining websites using three essential core technologies. HTML serves as the structural skeleton, organizing the raw content and text on the page. CSS acts as the design layer, applying visual styling, colors, layouts, and responsive formatting. Finally, JavaScript adds dynamic interactivity and logic, allowing the website to respond to user behavior in real time.</p>
+    
+  <div class="container">
+    <header class="banner">
+      <h1>Explore France</h1>
+    </header>
+   <nav class="hero">
+      <img src="https://www.tripsavvy.com/thmb/TzIG8GWE2VMPfGxPsSSmoyXfPYA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/TAM_3402-08aeec8bf338425791ce0825cb205e9a.jpg" height="200" width="200">
+    </nav>
+<p>France is a famous country in Western Europe known for its rich history, art, and fashion. <br> Its capital city is Paris, which is often called the "City of Light." Around 68 million people live in France, and the official language is French.</p>
     </div>
+
+<div class="sidebar">
+   <h3>Quick Facts</h3>
+        <ul>
+          <li>Capital: Paris</li>
+          <li>Language: French</li>
+          <li>Currency: Euro</li>
+        </ul>
+</div>
+
+    <footer>
+      <span>Created by Joy Nath</span>
+      <span>WebDev Period 5</span>
+    </footer>
+  </div>
 
   </body>
 </html>
