@@ -3,43 +3,44 @@
   <head>
     <title>French Landmarks</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
-    <script src="script.js"></script>
-    <style>
-      *{
-        background-color: #C5A059;
-        color: black;
-      }
-    </style>
   </head>
-  <body>
-<nav>
-    <a href="index.html">Home</a>
-    <a href="culture.html">Culture</a>
-    <a href="landmarks.html">Landmarks</a>
-    <a href="food.html">Food</a>
-</nav>
-<div id="css" class="banner">
-  <h1>French Landmarks</h1>
-</div>
-    <div class="main">
-       <img style="height: 300px;"  src="https://www.celebritycruises.com/blog/content/uploads/2022/07/landmarks-in-france-mont-saint-michel-abbey-near-le-havre-view-1024x684.jpg">
-       
-<p>France has many famous sights that millions of tourists visit every year. The Eiffel Tower is a giant iron tower in Paris and the country's most famous symbol. Visitors also love exploring the Palace of Versailles, a massive royal palace with huge gardens just outside the city.
-</p>
-<div class="sidebar">
-   <h3>Quick Facts</h3>
-        <ul>
-          <li>Eiffel Tower: Iconic iron tower built in Paris for the 1889 World's Fair</li>
-          <li>Palace of Versailles: Royal residence known for its Hall of Mirrors</li>
-          <li>Arc de Triomphe: Monumental arch in Paris honoring those who fought and died for France during the French Revolutionary and Napoleonic Wars.</li>
-        </ul>
-</div>
-    </div>
-    <footer>
-      <span>Created by Joy Nath</span>
-      <span>WebDev Period 5</span>
-    </footer>
-  </div>
+  <body class="landmarks-page">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="culture.html">Culture</a>
+      <a href="landmarks.html" class="active">Landmarks</a>
+      <a href="food.html">Food</a>
+    </nav>
 
+    <div class="container">
+      <header id="css" class="banner">
+        <h1>French Landmarks</h1>
+      </header>
+
+      <div class="main">
+        <section class="content-box">
+          <figure>
+            <img src="https://www.celebritycruises.com/blog/content/uploads/2022/07/landmarks-in-france-mont-saint-michel-abbey-near-le-havre-view-1024x684.jpg" alt="Mont-Saint-Michel in France" class="feature-img">
+            <figcaption>Mont-Saint-Michel along the French coast</figcaption>
+          </figure>
+          <p>France has many famous sights that millions of tourists visit every year. The Eiffel Tower is a giant iron tower in Paris and the country's most famous symbol. Visitors also love exploring the Palace of Versailles, a massive royal palace with huge gardens just outside the city.</p>
+          <p>Outside of Paris, landmarks like Mont-Saint-Michel—a medieval abbey built on a rocky tidal island in Normandy—show off centuries of French history and architecture.</p>
+        </section>
+
+        <aside class="sidebar">
+          <h3>Quick Facts</h3>
+          <ul>
+            <li>Eiffel Tower: Iconic iron tower built in Paris for the 1889 World's Fair</li>
+            <li>Palace of Versailles: Royal residence known for its Hall of Mirrors</li>
+            <li>Arc de Triomphe: Monumental arch in Paris honoring those who fought and died for France</li>
+          </ul>
+        </aside>
+      </div>
+
+      <footer>
+        <span>Created by Joy Nath</span>
+        <span>WebDev Period 5</span>
+      </footer>
+    </div>
   </body>
 </html>
