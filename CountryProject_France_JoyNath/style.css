@@ -9,19 +9,19 @@ body {
   padding: 0;
 }
 
-body.home-page {
+body.homepage {
   background-color: rgb(0, 85, 164);
 }
 
-body.culture-page {
+body.culturepage {
   background-color: #7D8C6E;
 }
 
-body.landmarks-page {
+body.landmarkspage {
   background-color: #C5A059;
 }
 
-body.food-page {
+body.foodpage {
   background-color: rgb(239, 65, 53);
 }
 
@@ -46,8 +46,7 @@ nav a {
   transition: 0.2s;
 }
 
-nav a:hover,
-nav a.active {
+nav a:hover {
   border-bottom: 2px solid black;
 }
 
@@ -78,7 +77,7 @@ nav a.active {
   color: black;
 }
 
-.flag-img {
+.flagimg {
   height: 70px;
   width: auto;
   border-radius: 4px;
@@ -92,7 +91,7 @@ nav a.active {
   color: blue;
 }
 
-.content-box {
+.contentbox {
   flex: 2;
   min-width: 280px;
   background-color: white;
@@ -105,7 +104,7 @@ figure {
   margin: 0 0 15px 0;
 }
 
-.feature-img {
+.featureimg {
   width: 100%;
   max-height: 320px;
   object-fit: cover;
@@ -113,14 +112,8 @@ figure {
   transition: transform 0.3s ease;
 }
 
-.feature-img:hover {
+.featureimg:hover {
   transform: scale(1.02);
-}
-
-figcaption {
-  font-size: 14px;
-  color: #444444;
-  margin-top: 6px;
 }
 
 .sidebar {
