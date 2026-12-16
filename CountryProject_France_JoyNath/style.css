@@ -1,7 +1,6 @@
 
 * {
   font-family: Arial;
-  box-sizing: border-box;
 }
 
 body {
@@ -30,8 +29,7 @@ nav {
   justify-content: space-around;
   align-items: center;
   background-color: white;
-  padding: 14px;
-  box-shadow: 0 2px 6px gray;
+  padding: 10px;
 }
 
 a {
@@ -41,9 +39,8 @@ a {
 nav a {
   color: black;
   font-weight: bold;
-  padding: 6px 12px;
+  padding: 5px 10px;
   border-bottom: 2px solid transparent;
-  transition: 0.2s;
 }
 
 nav a:hover {
@@ -52,7 +49,7 @@ nav a:hover {
 
 .container {
   width: 1000px;
-  margin: 25px auto;
+  margin: 20px auto;
   padding: 0 15px;
 }
 
@@ -60,12 +57,12 @@ nav a:hover {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 20px;
+  gap: 15px;
   background-color: blue;
   color: white;
-  padding: 20px;
-  border-radius: 10px;
+  padding: 15px;
   margin-bottom: 20px;
+  border-radius: 10px;
 }
 
 .banner h1 {
@@ -75,7 +72,6 @@ nav a:hover {
 .flagimg {
   height: 70px;
   width: auto;
-  border-radius: 4px;
 }
 
 .main {
@@ -88,9 +84,8 @@ nav a:hover {
 
 .contentbox {
   flex: 2;
-  width: 280px;
   background-color: white;
-  padding: 20px;
+  padding: 15px;
   border-radius: 10px;
 }
 
@@ -108,7 +103,6 @@ nav a:hover {
 
 .sidebar {
   flex: 1;
-  width: 240px;
   background-color: white;
   color: black;
   padding: 20px;
@@ -117,7 +111,7 @@ nav a:hover {
 
 .sidebar h3 {
   margin-top: 0;
-  border-bottom: 2px solid #ddd;
+  border-bottom: 2px solid gray;
   padding-bottom: 8px;
 }
 
@@ -139,5 +133,4 @@ footer {
   padding: 15px 20px;
   border-radius: 10px;
   margin-top: 20px;
-  font-size: 14px;
 }
